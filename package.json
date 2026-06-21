@@ -1,0 +1,19 @@
+{
+  "name": "hospital-management",
+  "version": "1.0.0",
+  "description": "A simple Student Management System built using **Node.js**, **Express.js**, **MongoDB**, **Mongoose**, and **EJS**.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "mongodb": "^7.3.0",
+    "mongoose": "^9.7.1"
+  }
+}
